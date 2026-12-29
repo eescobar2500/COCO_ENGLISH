@@ -1,0 +1,514 @@
+{
+  "_info": "Teoría por tema (clave = id del tema en config.json). Tipos de bloque: uses (¿cuándo se usa?), structure (afirmativa/negativa/pregunta), table, chips (palabras clave), examples, tip (variant: info | warning). Edita aquí y ejecuta npm run import.",
+
+  "present-simple": {
+    "summary": "Para hábitos, rutinas, hechos y horarios fijos. Es el tiempo de «lo que hago normalmente».",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Hábitos y rutinas", "en": "I drink coffee every morning.", "es": "Tomo café cada mañana." },
+        { "text": "Hechos y verdades generales", "en": "Water boils at 100 degrees.", "es": "El agua hierve a 100 grados." },
+        { "text": "Horarios fijos (transporte, clases)", "en": "The bus leaves at 7:00.", "es": "El autobús sale a las 7:00." },
+        { "text": "Gustos, opiniones y estados", "en": "I like music.", "es": "Me gusta la música." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + verbo (+ s/es con he, she, it)", "en": "She works in a bank.", "es": "Ella trabaja en un banco." },
+        { "form": "Negativa", "pattern": "Sujeto + don't / doesn't + verbo base", "en": "He doesn't like coffee.", "es": "A él no le gusta el café." },
+        { "form": "Pregunta", "pattern": "Do / Does + sujeto + verbo base + ?", "en": "Do you speak English?", "es": "¿Hablas inglés?" }
+      ] },
+      { "type": "table", "title": "¿Do o does?", "headers": ["Sujeto", "Pregunta", "Negativa"], "rows": [
+        ["I, you, we, they", "do", "don't (do not)"],
+        ["he, she, it", "does", "doesn't (does not)"]
+      ] },
+      { "type": "table", "title": "La -s de he, she, it", "headers": ["Regla", "Ejemplo"], "rows": [
+        ["Casi todos los verbos: + s", "work → works, play → plays"],
+        ["Terminan en -s, -sh, -ch, -x, -o: + es", "watch → watches, go → goes"],
+        ["Consonante + y: cambia y → ies", "study → studies"],
+        ["Irregular", "have → has"]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["always", "usually", "often", "sometimes", "rarely", "never", "every day", "on Mondays", "once a week"] },
+      { "type": "tip", "variant": "warning", "title": "Error común", "text": "Con does / doesn't el verbo vuelve a su forma base: She doesn't works ✗ → She doesn't work ✓. Does he plays? ✗ → Does he play? ✓" },
+      { "type": "tip", "title": "Posición de always, usually…", "text": "Van antes del verbo principal (I always study), pero después de to be (I am always tired)." }
+    ]
+  },
+
+  "present-continuous": {
+    "summary": "Para acciones que están pasando ahora mismo o en estos días.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Algo que pasa en este momento", "en": "I am working right now.", "es": "Estoy trabajando ahora mismo." },
+        { "text": "Algo temporal, de estos días", "en": "She is studying a lot these days.", "es": "Ella está estudiando mucho estos días." },
+        { "text": "Planes ya acordados para el futuro cercano", "en": "We are meeting tomorrow.", "es": "Nos vemos mañana (ya lo acordamos)." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + am / is / are + verbo-ing", "en": "He is talking on the cellphone.", "es": "Él está hablando por teléfono." },
+        { "form": "Negativa", "pattern": "Sujeto + am / is / are + not + verbo-ing", "en": "The baby isn't sleeping.", "es": "El bebé no está durmiendo." },
+        { "form": "Pregunta", "pattern": "Am / Is / Are + sujeto + verbo-ing + ?", "en": "Are you studying English?", "es": "¿Estás estudiando inglés?" }
+      ] },
+      { "type": "table", "title": "Am, is, are", "headers": ["Sujeto", "Verbo to be", "Contracción"], "rows": [
+        ["I", "am", "I'm"],
+        ["he, she, it", "is", "he's / isn't"],
+        ["you, we, they", "are", "you're / aren't"]
+      ] },
+      { "type": "table", "title": "Cómo agregar -ing", "headers": ["Regla", "Ejemplo"], "rows": [
+        ["Casi todos: + ing", "work → working"],
+        ["Termina en -e: quita la e", "make → making"],
+        ["Consonante + vocal + consonante: dobla la última", "run → running, swim → swimming"],
+        ["Termina en -ie: cambia a -ying", "lie → lying"]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["now", "right now", "at the moment", "currently", "these days", "today", "Look!", "Listen!"] },
+      { "type": "tip", "variant": "warning", "title": "Ojo", "text": "Actually significa «en realidad». «Actualmente» se dice currently." },
+      { "type": "tip", "title": "Verbos que casi nunca van en -ing", "text": "Los verbos de estado (like, love, know, want, need, understand) normalmente no van en continuo: I want a coffee ✓, I am wanting a coffee ✗." }
+    ]
+  },
+
+  "present-perfect": {
+    "summary": "Une el pasado con el presente: experiencias, cosas que empezaron antes y siguen, o resultados que se notan ahora.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Experiencias de vida (sin decir cuándo)", "en": "I have visited Mexico twice.", "es": "He visitado México dos veces." },
+        { "text": "Empezó en el pasado y sigue ahora", "en": "She has lived here since 2020.", "es": "Ella ha vivido aquí desde 2020." },
+        { "text": "Algo reciente con un resultado ahora", "en": "I have lost my keys.", "es": "He perdido mis llaves (y todavía no las tengo)." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + have / has + participio", "en": "I have finished my homework.", "es": "He terminado mi tarea." },
+        { "form": "Negativa", "pattern": "Sujeto + haven't / hasn't + participio", "en": "She hasn't called me.", "es": "Ella no me ha llamado." },
+        { "form": "Pregunta", "pattern": "Have / Has + sujeto + participio + ?", "en": "Have you ever eaten sushi?", "es": "¿Alguna vez has comido sushi?" }
+      ] },
+      { "type": "table", "title": "Have o has", "headers": ["Sujeto", "Auxiliar"], "rows": [
+        ["I, you, we, they", "have (I've, haven't)"],
+        ["he, she, it", "has (she's, hasn't)"]
+      ] },
+      { "type": "table", "title": "Since o for", "headers": ["Palabra", "Se usa con", "Ejemplo"], "rows": [
+        ["since (desde)", "el momento en que empezó", "since 2020, since Monday, since I was a child"],
+        ["for (durante / desde hace)", "cuánto tiempo ha pasado", "for two years, for a week, for a long time"]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["ever", "never", "already", "yet", "just", "since", "for", "so far", "recently"] },
+      { "type": "tip", "variant": "warning", "title": "Error común", "text": "Si dices cuándo pasó (yesterday, last year, in 2019) usa pasado simple: I saw him yesterday ✓, I have seen him yesterday ✗." },
+      { "type": "tip", "title": "Dónde va cada palabra", "text": "Yet va al final en negativas y preguntas (I haven't finished yet). Already, just y never van entre have y el participio (I have already eaten)." }
+    ]
+  },
+
+  "present-perfect-continuous": {
+    "summary": "Acciones que empezaron en el pasado y siguen pasando (o acaban de terminar), con énfasis en cuánto tiempo llevan.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Cuánto tiempo lleva pasando algo", "en": "I have been studying English for two months.", "es": "He estado estudiando inglés por dos meses." },
+        { "text": "Algo reciente que explica la situación actual", "en": "I'm tired because I have been running.", "es": "Estoy cansado porque he estado corriendo." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + have / has + been + verbo-ing", "en": "I have been running.", "es": "He estado corriendo." },
+        { "form": "Negativa", "pattern": "Sujeto + haven't / hasn't + been + verbo-ing", "en": "He hasn't been calling me.", "es": "Él no me ha estado llamando." },
+        { "form": "Pregunta", "pattern": "Have / Has + sujeto + been + verbo-ing + ?", "en": "Have you been sleeping well?", "es": "¿Has estado durmiendo bien?" }
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["for", "since", "all day", "lately", "recently", "How long…?"] },
+      { "type": "tip", "title": "Comparado con el present perfect", "text": "I have read the book = lo terminé. I have been reading the book = sigo leyéndolo." }
+    ]
+  },
+
+  "past-simple": {
+    "summary": "Para acciones terminadas en un momento concreto del pasado.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Acción terminada, con un momento definido", "en": "I visited my grandmother yesterday.", "es": "Visité a mi abuela ayer." },
+        { "text": "Varias acciones seguidas", "en": "I woke up, took a shower and went to work.", "es": "Me desperté, me bañé y me fui a trabajar." },
+        { "text": "Hábitos del pasado", "en": "I played soccer every weekend when I was a child.", "es": "Jugaba fútbol cada fin de semana cuando era niño." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + verbo en pasado (-ed o irregular)", "en": "She bought a new phone.", "es": "Ella compró un teléfono nuevo." },
+        { "form": "Negativa", "pattern": "Sujeto + didn't + verbo base", "en": "We didn't go to the party.", "es": "No fuimos a la fiesta." },
+        { "form": "Pregunta", "pattern": "Did + sujeto + verbo base + ?", "en": "Did you see the movie?", "es": "¿Viste la película?" }
+      ] },
+      { "type": "table", "title": "El verbo to be en pasado", "headers": ["Sujeto", "Afirmativa", "Negativa"], "rows": [
+        ["I, he, she, it", "was", "wasn't"],
+        ["you, we, they", "were", "weren't"]
+      ] },
+      { "type": "table", "title": "Cómo se forma el pasado", "headers": ["Regla", "Ejemplo"], "rows": [
+        ["Regulares: + ed", "work → worked"],
+        ["Terminan en -e: + d", "love → loved"],
+        ["Consonante + y: cambia a -ied", "study → studied"],
+        ["Consonante + vocal + consonante: dobla", "stop → stopped"],
+        ["Irregulares: de memoria", "go → went, buy → bought, eat → ate, see → saw"]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["yesterday", "last night", "last week", "last year", "two days ago", "in 2019", "when I was a child"] },
+      { "type": "tip", "variant": "warning", "title": "Error común", "text": "Con did / didn't el verbo va en forma base: Did you saw? ✗ → Did you see? ✓. She didn't went ✗ → She didn't go ✓." },
+      { "type": "tip", "title": "Cómo suena el -ed", "text": "/t/ después de sonidos sordos (worked, watched), /d/ en la mayoría (played, cleaned) e /id/ después de t o d (wanted, needed)." }
+    ]
+  },
+
+  "past-continuous": {
+    "summary": "Para acciones que estaban en progreso en un momento del pasado.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Algo en progreso en un momento del pasado", "en": "At 8 p.m. I was watching TV.", "es": "A las 8 p.m. estaba viendo televisión." },
+        { "text": "Una acción larga interrumpida por otra corta", "en": "I was walking home when I saw an accident.", "es": "Estaba caminando a casa cuando vi un accidente." },
+        { "text": "Dos acciones al mismo tiempo", "en": "She was cooking while he was cleaning.", "es": "Ella estaba cocinando mientras él estaba limpiando." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + was / were + verbo-ing", "en": "They were playing soccer.", "es": "Ellos estaban jugando fútbol." },
+        { "form": "Negativa", "pattern": "Sujeto + wasn't / weren't + verbo-ing", "en": "We weren't sleeping.", "es": "No estábamos durmiendo." },
+        { "form": "Pregunta", "pattern": "Was / Were + sujeto + verbo-ing + ?", "en": "Were you working yesterday?", "es": "¿Estabas trabajando ayer?" }
+      ] },
+      { "type": "table", "title": "Was o were", "headers": ["Sujeto", "Auxiliar"], "rows": [
+        ["I, he, she, it", "was (wasn't)"],
+        ["you, we, they", "were (weren't)"]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["while", "when", "at 8 p.m. yesterday", "all night", "at that moment"] },
+      { "type": "tip", "title": "When y while", "text": "When + pasado simple para la acción corta que interrumpe; while + pasado continuo para la acción larga: While I was cooking, the phone rang." }
+    ]
+  },
+
+  "past-perfect": {
+    "summary": "El «pasado del pasado»: algo que pasó antes que otra acción que también es pasada.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Algo que pasó antes que otra acción pasada", "en": "When I arrived, the movie had started.", "es": "Cuando llegué, la película ya había empezado." },
+        { "text": "Explicar la causa de algo en el pasado", "en": "He was tired because he had worked all day.", "es": "Estaba cansado porque había trabajado todo el día." },
+        { "text": "Experiencias hasta un momento pasado", "en": "I had never seen snow before that trip.", "es": "Nunca había visto nieve antes de ese viaje." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + had + participio", "en": "She had eaten.", "es": "Ella había comido." },
+        { "form": "Negativa", "pattern": "Sujeto + hadn't + participio", "en": "They hadn't finished.", "es": "Ellos no habían terminado." },
+        { "form": "Pregunta", "pattern": "Had + sujeto + participio + ?", "en": "Had you studied English before?", "es": "¿Habías estudiado inglés antes?" }
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["already", "before", "after", "by the time", "never… before", "when"] },
+      { "type": "tip", "title": "¿Qué pasó primero?", "text": "Lo que lleva had + participio pasó primero; lo que va en pasado simple, después. When I arrived (2º), the movie had started (1º)." },
+      { "type": "tip", "title": "Fácil de conjugar", "text": "Had es igual para todos los sujetos: I had, she had, they had. Contracción: I'd, she'd, hadn't." }
+    ]
+  },
+
+  "future-simple": {
+    "summary": "Will: para decisiones del momento, predicciones (opiniones), promesas y ofrecimientos.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Decisión que tomas en el momento", "en": "The phone is ringing. I'll answer it.", "es": "El teléfono está sonando. Yo contesto." },
+        { "text": "Predicción u opinión", "en": "I think he will win.", "es": "Creo que él ganará." },
+        { "text": "Promesas", "en": "I will call you tomorrow.", "es": "Te llamaré mañana." },
+        { "text": "Ofrecer ayuda", "en": "I'll help you with that.", "es": "Te ayudo con eso." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + will + verbo base", "en": "It will rain tonight.", "es": "Lloverá esta noche." },
+        { "form": "Negativa", "pattern": "Sujeto + won't + verbo base", "en": "She won't come.", "es": "Ella no vendrá." },
+        { "form": "Pregunta", "pattern": "Will + sujeto + verbo base + ?", "en": "Will you help me?", "es": "¿Me ayudarás?" }
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["tomorrow", "next week", "soon", "later", "in the future", "I think…", "probably", "maybe"] },
+      { "type": "tip", "variant": "warning", "title": "Error común", "text": "Will es igual para todos y el verbo no cambia: She will goes ✗ → She will go ✓. Contracciones: I'll, you'll, won't (will not)." },
+      { "type": "tip", "title": "Will o going to", "text": "Will: decisiones del momento y opiniones. Going to: planes que ya tenías y cosas que se ven venir. Mira el tema Going to." }
+    ]
+  },
+
+  "going-to": {
+    "summary": "Para planes e intenciones que ya decidiste, y para predicciones cuando hay evidencia.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Planes que ya decidiste", "en": "I am going to study tonight.", "es": "Voy a estudiar esta noche." },
+        { "text": "Predicción con evidencia (lo estás viendo)", "en": "Look at those clouds! It is going to rain.", "es": "¡Mira esas nubes! Va a llover." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + am / is / are + going to + verbo base", "en": "She is going to buy a car.", "es": "Ella va a comprar un carro." },
+        { "form": "Negativa", "pattern": "Sujeto + am / is / are + not + going to + verbo base", "en": "They aren't going to come.", "es": "Ellos no van a venir." },
+        { "form": "Pregunta", "pattern": "Am / Is / Are + sujeto + going to + verbo base + ?", "en": "Are you going to travel this summer?", "es": "¿Vas a viajar este verano?" }
+      ] },
+      { "type": "table", "title": "Will o going to", "headers": ["Situación", "Usa", "Ejemplo"], "rows": [
+        ["Decisión en el momento", "will", "I'll take this one."],
+        ["Plan que ya tenías", "going to", "I'm going to visit my mom on Sunday."],
+        ["Predicción por opinión", "will", "I think it will be a good day."],
+        ["Predicción con evidencia", "going to", "Look! It's going to rain."]
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["tonight", "tomorrow", "this weekend", "next month", "soon", "in two weeks"] },
+      { "type": "tip", "variant": "warning", "title": "Error común", "text": "No olvides el verbo to be: I going to study ✗ → I am going to study ✓." },
+      { "type": "tip", "title": "Gonna", "text": "En conversación se oye «gonna»: I'm gonna study. Se dice así, pero al escribir usa going to." }
+    ]
+  },
+
+  "future-continuous": {
+    "summary": "Para acciones que estarán en progreso en un momento del futuro.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Algo que estará pasando en un momento futuro", "en": "This time tomorrow I will be working.", "es": "Mañana a esta hora estaré trabajando." },
+        { "text": "Planes que ya están en marcha", "en": "She will be studying at 8 p.m.", "es": "Ella estará estudiando a las 8 p.m." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + will + be + verbo-ing", "en": "I will be working tomorrow.", "es": "Estaré trabajando mañana." },
+        { "form": "Negativa", "pattern": "Sujeto + won't + be + verbo-ing", "en": "I won't be working.", "es": "No estaré trabajando." },
+        { "form": "Pregunta", "pattern": "Will + sujeto + be + verbo-ing + ?", "en": "Will you be working?", "es": "¿Estarás trabajando?" }
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["this time tomorrow", "at 8 p.m. tonight", "next week", "all day tomorrow"] },
+      { "type": "tip", "title": "Siempre igual", "text": "Will + be + -ing no cambia con el sujeto: I will be, she will be, they will be." }
+    ]
+  },
+
+  "future-perfect": {
+    "summary": "Para algo que ya estará terminado antes de un momento del futuro.",
+    "blocks": [
+      { "type": "uses", "title": "¿Cuándo se usa?", "items": [
+        { "text": "Algo terminado antes de un momento futuro", "en": "I will have finished my homework by 8 p.m.", "es": "Habré terminado mi tarea para las 8 p.m." },
+        { "text": "Cuánto tiempo habrá pasado en un momento futuro", "en": "In June I will have worked here for five years.", "es": "En junio habré trabajado aquí por cinco años." }
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + will have + participio", "en": "She will have graduated.", "es": "Ella se habrá graduado." },
+        { "form": "Negativa", "pattern": "Sujeto + won't have + participio", "en": "We won't have finished.", "es": "No habremos terminado." },
+        { "form": "Pregunta", "pattern": "Will + sujeto + have + participio + ?", "en": "Will you have eaten by then?", "es": "¿Habrás comido para entonces?" }
+      ] },
+      { "type": "chips", "title": "Palabras que lo acompañan", "items": ["by 8 p.m.", "by tomorrow", "by next year", "by the time…", "before"] },
+      { "type": "tip", "title": "La palabra clave: by", "text": "By significa «para» o «antes de» un momento: By Friday, I will have finished. Si ves by + un momento futuro, piensa en el future perfect." }
+    ]
+  },
+
+  "regular-verbs": {
+    "summary": "Los verbos regulares forman el pasado y el participio agregando -ed. Ambas formas son iguales.",
+    "blocks": [
+      { "type": "table", "title": "Reglas para agregar -ed", "headers": ["Regla", "Ejemplo"], "rows": [
+        ["Casi todos: + ed", "work → worked → worked"],
+        ["Terminan en -e: solo + d", "love → loved, decide → decided"],
+        ["Consonante + y: cambia y → ied", "study → studied, carry → carried"],
+        ["Vocal + y: solo + ed", "play → played, enjoy → enjoyed"],
+        ["Consonante + vocal + consonante (sílaba fuerte): dobla", "stop → stopped, rub → rubbed"]
+      ] },
+      { "type": "table", "title": "Cómo suena el -ed", "headers": ["Sonido", "Cuándo", "Ejemplos"], "rows": [
+        ["/t/", "después de p, k, s, sh, ch, f", "worked, watched, kissed"],
+        ["/d/", "después de vocales y otros sonidos", "played, cleaned, called"],
+        ["/id/", "después de t o d (se agrega una sílaba)", "wanted, needed, decided"]
+      ] },
+      { "type": "examples", "title": "Ejemplos", "items": [
+        { "en": "I worked yesterday.", "es": "Trabajé ayer." },
+        { "en": "I have studied English.", "es": "He estudiado inglés." },
+        { "en": "She cancelled the appointment.", "es": "Ella canceló la cita." }
+      ] },
+      { "type": "tip", "title": "Para qué sirve cada forma", "text": "Pasado: past simple (I worked). Participio: present perfect (I have worked), past perfect (I had worked) y future perfect (I will have worked)." }
+    ]
+  },
+
+  "irregular-verbs": {
+    "summary": "Los verbos irregulares no usan -ed: hay que aprenderlos de memoria. Estudiarlos por patrones ayuda mucho.",
+    "blocks": [
+      { "type": "table", "title": "Agrupados por patrón", "headers": ["Patrón", "Base → pasado → participio"], "rows": [
+        ["Las tres iguales (A-A-A)", "cut → cut → cut, put → put → put, cost → cost → cost"],
+        ["Pasado = participio (A-B-B)", "buy → bought → bought, spend → spent → spent, sleep → slept → slept, have → had → had, build → built → built, lose → lost → lost"],
+        ["Las tres distintas (A-B-C)", "go → went → gone, eat → ate → eaten, drive → drove → driven, swim → swam → swum, drink → drank → drunk, fly → flew → flown, hide → hid → hidden"],
+        ["Base = participio (A-B-A)", "come → came → come, run → ran → run, become → became → become"]
+      ] },
+      { "type": "examples", "title": "Ejemplos", "items": [
+        { "en": "I bought a new phone.", "es": "Compré un teléfono nuevo." },
+        { "en": "I have spent all my money.", "es": "He gastado todo mi dinero." },
+        { "en": "She has driven to work.", "es": "Ella ha manejado al trabajo." }
+      ] },
+      { "type": "tip", "title": "Get", "text": "get → got → got / gotten. Gotten es la forma del inglés americano (la que usa tu coach): I have gotten used to it." },
+      { "type": "tip", "title": "Truco de estudio", "text": "Aprende las tres formas juntas y en voz alta (buy, bought, bought) y repásalas por grupos del mismo patrón." }
+    ]
+  },
+
+  "modal-verbs": {
+    "summary": "Verbos auxiliares que expresan habilidad, posibilidad, permiso, obligación o consejo. Van antes del verbo principal.",
+    "blocks": [
+      { "type": "table", "title": "Los modales y su significado", "headers": ["Modal", "Significado", "Uso", "Ejemplo"], "rows": [
+        ["can", "poder", "habilidad, permiso informal", "I can swim."],
+        ["could", "podía / podría", "habilidad pasada, posibilidad", "I could run fast."],
+        ["should", "debería", "consejo, recomendación", "You should rest."],
+        ["must", "deber (tener que)", "obligación fuerte", "You must wear a helmet."],
+        ["may", "puede que / poder", "posibilidad, permiso formal", "It may rain."],
+        ["might", "podría / quizás", "posibilidad menos segura", "She might arrive late."],
+        ["will", "(futuro)", "futuro, decisiones", "I will call you."],
+        ["would", "(condicional -ría)", "situaciones hipotéticas, cortesía", "I would travel."]
+      ] },
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + modal + verbo base", "en": "You should go to the doctor.", "es": "Deberías ir al médico." },
+        { "form": "Negativa", "pattern": "Sujeto + modal + not + verbo base", "en": "You shouldn't eat spicy food.", "es": "No deberías comer picante." },
+        { "form": "Pregunta", "pattern": "Modal + sujeto + verbo base + ?", "en": "Should she call her mom?", "es": "¿Debería ella llamar a su mamá?" }
+      ] },
+      { "type": "chips", "title": "Negativas contraídas", "items": ["can't", "couldn't", "shouldn't", "mustn't", "won't", "wouldn't"] },
+      { "type": "tip", "variant": "warning", "title": "Errores comunes", "text": "Los modales no llevan -s ni to: She cans swim ✗ → She can swim ✓. I must to go ✗ → I must go ✓. El verbo siguiente va en forma base (I should rest, no I should rested)." },
+      { "type": "tip", "title": "¿Qué tan seguro es?", "text": "Para posibilidad: might (menos segura) → may (posible) → could (más probable)." }
+    ]
+  },
+
+  "adverbs": {
+    "summary": "Los adverbios agregan información a un verbo, un adjetivo u otro adverbio: cómo, cuándo, dónde o con qué frecuencia pasa algo.",
+    "blocks": [
+      { "type": "table", "title": "Tipos de adverbios", "headers": ["Tipo", "Responde a", "Ejemplos"], "rows": [
+        ["De modo (manner)", "How? ¿Cómo?", "quickly, slowly, carefully, easily, well, badly"],
+        ["De frecuencia (frequency)", "How often? ¿Con qué frecuencia?", "always, usually, often, sometimes, rarely, never"],
+        ["De tiempo (time)", "When? ¿Cuándo?", "today, yesterday, tomorrow, now, soon, later"],
+        ["De lugar (place)", "Where? ¿Dónde?", "here, there, everywhere, outside, inside, upstairs"]
+      ] },
+      { "type": "table", "title": "Cómo se forman los de modo", "headers": ["Regla", "Ejemplo"], "rows": [
+        ["Adjetivo + ly (como -mente)", "quick → quickly, slow → slowly"],
+        ["Termina en -y: cambia a -ily", "easy → easily, happy → happily"],
+        ["Irregulares", "good → well, fast → fast, hard → hard"]
+      ] },
+      { "type": "examples", "title": "Adjetivo o adverbio", "items": [
+        { "en": "The turtle is slow.", "es": "La tortuga es lenta. (adjetivo: describe a la tortuga)" },
+        { "en": "The turtle walks slowly.", "es": "La tortuga camina lentamente. (adverbio: describe cómo camina)" }
+      ] },
+      { "type": "tip", "title": "Posición de los de frecuencia", "text": "Antes del verbo principal (I always study), pero después de to be (She is never late)." }
+    ]
+  },
+
+  "superlatives": {
+    "summary": "Sirven para decir que algo o alguien tiene una característica en el grado máximo dentro de un grupo. Casi siempre llevan THE.",
+    "blocks": [
+      { "type": "table", "title": "Cómo se forman", "headers": ["Adjetivo", "Regla", "Ejemplo"], "rows": [
+        ["1 sílaba", "the + adjetivo + -est", "tall → the tallest"],
+        ["2 sílabas terminado en -y", "y → i + -est", "happy → the happiest"],
+        ["2 o más sílabas", "the most + adjetivo", "beautiful → the most beautiful"],
+        ["Irregulares", "de memoria", "good → the best, bad → the worst, far → the farthest, little → the least"]
+      ] },
+      { "type": "examples", "title": "Ejemplos", "items": [
+        { "en": "He is the tallest boy in the class.", "es": "Él es el chico más alto de la clase." },
+        { "en": "That is the most famous restaurant.", "es": "Ese es el restaurante más famoso." },
+        { "en": "Today is the best day.", "es": "Hoy es el mejor día." }
+      ] },
+      { "type": "tip", "title": "Tall o high", "text": "Tall: estatura de personas y objetos (the tallest student). High: altura o elevación de montañas y lugares (the highest mountain)." }
+    ]
+  },
+
+  "wish": {
+    "summary": "WISH expresa deseos sobre algo distinto a la realidad: un deseo, una posibilidad o un cambio. No habla del futuro real.",
+    "blocks": [
+      { "type": "structure", "title": "Las tres estructuras", "rows": [
+        { "form": "Wish + pasado", "pattern": "Sujeto + wish + sujeto + pasado simple", "en": "I wish I had a car.", "es": "Desearía tener un auto." },
+        { "form": "Wish + could", "pattern": "Sujeto + wish + sujeto + could + verbo base", "en": "I wish I could travel.", "es": "Desearía poder viajar." },
+        { "form": "Wish + would", "pattern": "Sujeto + wish + sujeto + would + verbo base", "en": "I wish it would stop raining.", "es": "Desearía que dejara de llover." }
+      ] },
+      { "type": "table", "title": "¿Cuál uso?", "headers": ["Estructura", "Uso"], "rows": [
+        ["wish + pasado", "deseo una realidad diferente ahora"],
+        ["wish + could", "deseo tener la capacidad o posibilidad de hacer algo"],
+        ["wish + would", "deseo que algo o alguien cambie o deje de pasar"]
+      ] },
+      { "type": "tip", "title": "To be con wish", "text": "Con to be se usa WERE para todos los sujetos: I wish I were rich. I wish she were here." }
+    ]
+  },
+
+  "participial-adjectives": {
+    "summary": "Adjetivos que vienen de verbos. -ED describe cómo se siente una persona; -ING describe la cosa o situación que provoca esa sensación.",
+    "blocks": [
+      { "type": "table", "title": "-ED o -ING", "headers": ["Verbo", "-ED (la persona se siente)", "-ING (lo que lo provoca)"], "rows": [
+        ["bore", "bored (aburrido)", "boring (aburrido, que aburre)"],
+        ["interest", "interested (interesado)", "interesting (interesante)"],
+        ["excite", "excited (emocionado)", "exciting (emocionante)"],
+        ["tire", "tired (cansado)", "tiring (agotador)"],
+        ["surprise", "surprised (sorprendido)", "surprising (sorprendente)"],
+        ["confuse", "confused (confundido)", "confusing (confuso)"],
+        ["amaze", "amazed (asombrado)", "amazing (asombroso)"]
+      ] },
+      { "type": "examples", "title": "Ejemplos", "items": [
+        { "en": "I am bored. The class is boring.", "es": "Estoy aburrido. La clase es aburrida." },
+        { "en": "I am excited because the concert is exciting.", "es": "Estoy emocionado porque el concierto es emocionante." }
+      ] },
+      { "type": "tip", "variant": "warning", "title": "Ojo", "text": "I am boring = soy aburrido (aburro a los demás). I am bored = estoy aburrido. ¡Cuidado con lo que dices!" }
+    ]
+  },
+
+  "maybe-may-be": {
+    "summary": "Dos formas que expresan posibilidad, pero se usan distinto: maybe es una palabra; may be son dos (el modal may + el verbo be).",
+    "blocks": [
+      { "type": "table", "title": "Comparación", "headers": ["", "Maybe", "May be"], "rows": [
+        ["Forma", "una palabra", "dos palabras (may + be)"],
+        ["Significado", "quizás, tal vez", "puede ser, puede estar"],
+        ["Posición", "al inicio, en medio o al final", "después del sujeto"],
+        ["Ejemplo", "Maybe she is at home.", "She may be at home."]
+      ] },
+      { "type": "examples", "title": "Ejemplos equivalentes", "items": [
+        { "en": "Maybe he is late. = He may be late.", "es": "Quizás él llegue tarde. = Puede que él llegue tarde." },
+        { "en": "Maybe it is true. = It may be true.", "es": "Quizás sea cierto. = Puede que sea cierto." }
+      ] },
+      { "type": "tip", "title": "Truco", "text": "Si puedes cambiarlo por «perhaps» (quizás), es maybe. Si puedes cambiarlo por «might be», es may be." }
+    ]
+  },
+
+  "phrasal-verbs": {
+    "summary": "Un verbo + una partícula (up, on, off, out…) que juntos tienen un significado nuevo. Hay que aprenderlos como un bloque.",
+    "blocks": [
+      { "type": "examples", "title": "La partícula cambia el significado", "items": [
+        { "en": "look → look for → look after → look up", "es": "mirar → buscar → cuidar → buscar (información)" },
+        { "en": "get → get up → get on → get along with", "es": "conseguir → levantarse → subirse → llevarse bien con" }
+      ] },
+      { "type": "table", "title": "Separables e inseparables", "headers": ["Tipo", "Ejemplo", "Nota"], "rows": [
+        ["Separables", "Turn on the TV. / Turn the TV on. / Turn it on.", "con pronombre (it, him, her) va en medio: turn it on ✓, turn on it ✗"],
+        ["Inseparables", "I look after my sister.", "no se separan: look my sister after ✗"]
+      ] },
+      { "type": "table", "title": "Pistas de algunas partículas", "headers": ["Partícula", "Idea frecuente", "Ejemplos"], "rows": [
+        ["up", "hacia arriba, aumentar o completar", "get up, stand up, turn up, clean up"],
+        ["down", "hacia abajo, disminuir", "sit down, slow down, turn down, calm down"],
+        ["on / off", "encender / apagar, subirse / bajarse", "turn on, turn off, get on, get off"],
+        ["out", "hacia afuera, hasta el final", "go out, find out, run out of, figure out"],
+        ["back", "regresar, devolver", "come back, give back, call back"]
+      ] },
+      { "type": "tip", "title": "Cómo estudiarlos", "text": "Apréndelos con una oración de ejemplo y agrúpalos por partícula o por situación (rutina, viajes, emociones). Anótalos en tu cuaderno, como recomendó tu coach." }
+    ]
+  },
+
+  "linking-words": {
+    "summary": "Palabras que unen ideas y hacen que tus respuestas suenen más fluidas.",
+    "blocks": [
+      { "type": "table", "title": "Palabras de enlace", "headers": ["Palabra", "Significado", "Función"], "rows": [
+        ["and", "y", "agregar"],
+        ["but", "pero", "contraste"],
+        ["however", "sin embargo", "contraste (más formal)"],
+        ["because", "porque", "causa"],
+        ["so", "así que, por eso", "resultado"],
+        ["first", "primero", "orden"],
+        ["then", "luego, entonces", "secuencia"],
+        ["finally", "finalmente", "conclusión"]
+      ] },
+      { "type": "examples", "title": "Ejemplos", "items": [
+        { "en": "I was tired, so I went to bed early.", "es": "Estaba cansado, así que me acosté temprano." },
+        { "en": "First I study, then I play.", "es": "Primero estudio, luego juego." }
+      ] },
+      { "type": "tip", "title": "Consejo de tu coach", "text": "Usa conectores para desarrollar tus respuestas en varias oraciones (por ejemplo, 9 oraciones en 35 segundos)." }
+    ]
+  },
+
+  "time-expressions": {
+    "summary": "Expresiones que indican cuándo pasa algo. Muchas te dicen qué tiempo verbal usar.",
+    "blocks": [
+      { "type": "table", "title": "Qué tiempo acompañan", "headers": ["Expresiones", "Tiempo verbal"], "rows": [
+        ["now, right now, at this moment, currently, these days", "Present Continuous"],
+        ["always, usually, every day, on Mondays", "Present Simple"],
+        ["yesterday, last week, two days ago, in 2019", "Past Simple"],
+        ["since, for, already, yet, ever, never, just", "Present Perfect"],
+        ["tomorrow, next week, soon, tonight", "Will / Going to"],
+        ["by 8 p.m., by next year", "Future Perfect"],
+        ["long-term, short-term", "metas a largo y corto plazo"]
+      ] },
+      { "type": "tip", "variant": "warning", "title": "Ojo", "text": "Actually = en realidad. Actualmente = currently." }
+    ]
+  },
+
+  "get-used-to": {
+    "summary": "Get used to = acostumbrarse. Expresa que algo deja de ser extraño o nuevo y se vuelve cómodo.",
+    "blocks": [
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Afirmativa", "pattern": "Sujeto + get used to + verbo-ing / sustantivo", "en": "I need to get used to drinking more water.", "es": "Necesito acostumbrarme a tomar más agua." },
+        { "form": "Negativa", "pattern": "Sujeto + auxiliar + not + get used to + verbo-ing", "en": "She doesn't get used to working at night.", "es": "Ella no se acostumbra a trabajar de noche." },
+        { "form": "Con to be", "pattern": "Sujeto + am / is / are + getting used to + verbo-ing", "en": "I'm getting used to waking up early.", "es": "Me estoy acostumbrando a levantarme temprano." }
+      ] },
+      { "type": "table", "title": "Get cambia según el tiempo", "headers": ["Tiempo", "Ejemplo"], "rows": [
+        ["Present continuous", "I am getting used to walking home."],
+        ["Simple past", "I never got used to speaking faster."],
+        ["Present perfect", "I have gotten used to waking up early."],
+        ["Past continuous", "They didn't know I was getting used to this routine."],
+        ["Con need to / modales", "I need to get used to drinking water."]
+      ] },
+      { "type": "tip", "variant": "warning", "title": "Error común (tuyo en clase)", "text": "Después de get used to el verbo va en -ing: I'm getting used to wake up ✗ → I'm getting used to waking up ✓." },
+      { "type": "tip", "title": "Be used to", "text": "Be used to = estar acostumbrado (ya lo es): I am used to working at night. Get used to = el proceso de acostumbrarse." }
+    ]
+  },
+
+  "second-conditional": {
+    "summary": "Para hablar y preguntar sobre situaciones hipotéticas que probablemente no van a pasar.",
+    "blocks": [
+      { "type": "structure", "title": "Estructura", "rows": [
+        { "form": "Pregunta", "pattern": "WH + would + sujeto + verbo + if + sujeto + pasado + ?", "en": "What would you do if you won the lottery?", "es": "¿Qué harías si ganaras la lotería?" },
+        { "form": "Respuesta", "pattern": "If + sujeto + pasado, sujeto + would + verbo", "en": "If I won the lottery, I would travel.", "es": "Si ganara la lotería, viajaría." },
+        { "form": "Con to be", "pattern": "If + sujeto + were…", "en": "If I were the president, I would lower the taxes.", "es": "Si yo fuera el presidente, bajaría los impuestos." }
+      ] },
+      { "type": "table", "title": "Cómo se traduce", "headers": ["Inglés", "Español"], "rows": [
+        ["would + verbo", "-ría (haría, viajaría, comprarías)"],
+        ["if + pasado", "si + -ra / -se (si tuviera, si ganara, si viviera)"],
+        ["would like to + verbo", "me gustaría + verbo"]
+      ] },
+      { "type": "tip", "title": "Al responder, cambia el orden", "text": "Pregunta: What would you do if you were the president? Respuesta: primero el if → If I were the president, I would…" },
+      { "type": "tip", "variant": "warning", "title": "Ojo", "text": "Con to be se usa were para todos los sujetos (If I were, if she were). Y would like lleva to: Where would you like to travel?" }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+# Dependencias (se reinstalan con `npm install`)
+node_modules/
+
+# Progreso personal de los jugadores (se crea solo al jugar)
+data/progress.json
+data/*.tmp
+*.tmp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variables de entorno / secretos
+.env
+.env.*
+!.env.example
+
+# Cobertura de tests y cachés
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+
+# Builds / empaquetados
+dist/
+build/
+*.zip
+*.tgz
+
+# Archivos temporales de Office (al abrir los Excel de origen)
+~$*
+
+# Sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editores / IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# Configuración local de Claude Code
+.claude/settings.local.json

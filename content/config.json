@@ -1,0 +1,286 @@
+{
+  "_sources": "Rutas relativas a la carpeta del proyecto CocoEnglish",
+  "sources": {
+    "vocabulary": "../English_Vocabulary.xlsx",
+    "homeworks": "../Homeworks.xlsx",
+    "notebook": "../English_Learning_Notebook.md"
+  },
+  "_topicTips": "Cada tema puede tener \"tip\": un repaso corto que se muestra y se lee en la pantalla ¿Listo? antes de jugar.",
+  "topics": [
+    {
+      "id": "present-simple",
+      "name": "Present Simple",
+      "group": "tenses",
+      "tip": "Hábitos y rutinas: sujeto + verbo (he/she/it + s). Negativa y pregunta con do/does + verbo base: She doesn't work. Do you speak English?"
+    },
+    {
+      "id": "present-continuous",
+      "name": "Present Continuous",
+      "group": "tenses",
+      "tip": "Acciones que pasan ahora: sujeto + am/is/are + verbo-ing (I am working). Negativa: isn't / aren't. Pregunta: Are you studying?"
+    },
+    {
+      "id": "present-perfect",
+      "name": "Present Perfect",
+      "group": "tenses",
+      "tip": "Experiencias o algo que empezó antes y sigue: have/has + participio (I have visited Mexico). Since = desde (punto de inicio), for = durante (duración). Si dices cuándo pasó, usa pasado simple."
+    },
+    {
+      "id": "present-perfect-continuous",
+      "name": "Present Perfect Continuous",
+      "group": "tenses",
+      "tip": "Algo que empezó antes y sigue hasta ahora: sujeto + have/has + been + verbo-ing (I have been running). He, she e it usan has."
+    },
+    {
+      "id": "past-simple",
+      "name": "Past Simple",
+      "group": "tenses",
+      "tip": "Acciones terminadas en el pasado: verbo + ed o irregular (I visited, she bought). Con did / didn't el verbo va en forma base: Did you see? I didn't go."
+    },
+    {
+      "id": "past-continuous",
+      "name": "Past Continuous",
+      "group": "tenses",
+      "tip": "Algo en progreso en el pasado: was/were + verbo-ing (I was watching TV). La acción corta que interrumpe va en pasado simple: ...when you called."
+    },
+    {
+      "id": "past-perfect",
+      "name": "Past Perfect",
+      "group": "tenses",
+      "tip": "El pasado del pasado: had + participio (the movie had started). Lo que lleva had pasó primero."
+    },
+    {
+      "id": "future-simple",
+      "name": "Future Simple (will)",
+      "group": "tenses",
+      "tip": "Decisiones del momento, predicciones y promesas: will + verbo base (I will call you). Negativa: won't. Will es igual para todos los sujetos."
+    },
+    {
+      "id": "going-to",
+      "name": "Going to",
+      "group": "tenses",
+      "tip": "Planes ya decididos y predicciones con evidencia: am/is/are + going to + verbo base (I am going to study). No olvides am/is/are."
+    },
+    {
+      "id": "future-continuous",
+      "name": "Future Continuous",
+      "group": "tenses",
+      "tip": "Algo que estará pasando en un momento del futuro: sujeto + will + be + verbo-ing (I will be working tomorrow)."
+    },
+    {
+      "id": "future-perfect",
+      "name": "Future Perfect",
+      "group": "tenses",
+      "tip": "Algo terminado antes de un momento futuro: will have + participio (I will have finished by 8 p.m.). La palabra clave es by."
+    },
+    {
+      "id": "regular-verbs",
+      "name": "Verbos regulares",
+      "group": "grammar",
+      "tip": "El pasado y el participio se forman agregando -ed: work → worked. Si termina en -e, solo -d (love → loved); consonante + y cambia a -ied (study → studied)."
+    },
+    {
+      "id": "irregular-verbs",
+      "name": "Verbos irregulares",
+      "group": "grammar",
+      "tip": "No siguen la regla del -ed: hay que memorizarlos. buy → bought → bought, drive → drove → driven, swim → swam → swum."
+    },
+    {
+      "id": "get-used-to",
+      "name": "Get used to (acostumbrarse)",
+      "group": "grammar",
+      "tip": "Get used to = acostumbrarse. Después va un verbo en -ing o un sustantivo: I'm getting used to waking up early. La forma de get cambia según el tiempo: got used to (pasado), have gotten used to (present perfect), am getting used to (con verb to be)."
+    },
+    {
+      "id": "second-conditional",
+      "name": "Second Conditional (preguntas)",
+      "group": "grammar",
+      "tip": "Para preguntar por situaciones hipotéticas: WH + would + sujeto + verbo + if + pasado (What would you do if you won the lottery?). Para responder, va primero el if: If I were the president, I would lower the taxes. Con to be se usa were para todos. Would like + to + verbo: Where would you like to travel?"
+    },
+    {
+      "id": "modal-verbs",
+      "name": "Verbos modales",
+      "group": "grammar",
+      "tip": "Van antes del verbo principal, que queda en forma base, y nunca cambian (sin -s ni -ed). can = poder · could = podía/podría · should = debería · must = deber · may = puede que · might = quizás · will = futuro · would = condicional (viajaría)."
+    },
+    {
+      "id": "adverbs",
+      "name": "Adverbios",
+      "group": "grammar",
+      "tip": "Dicen cómo (quickly), con qué frecuencia (always), cuándo (tomorrow) o dónde (here) pasa algo. Muchos adverbios de modo terminan en -ly, como -mente en español."
+    },
+    {
+      "id": "superlatives",
+      "name": "Superlativos",
+      "group": "grammar",
+      "tip": "1 sílaba → the + -est (the tallest). Termina en -y → -iest (the happiest). 2 o más sílabas → the most (the most beautiful). Irregulares: good → the best, bad → the worst."
+    },
+    {
+      "id": "wish",
+      "name": "Deseos con WISH",
+      "group": "grammar",
+      "tip": "Deseos distintos a la realidad: wish + pasado (I wish I had a car) · wish + could + verbo (poder hacer algo) · wish + would + verbo (que algo cambie). Con to be se usa were para todos."
+    },
+    {
+      "id": "participial-adjectives",
+      "name": "Adjetivos -ED vs -ING",
+      "group": "grammar",
+      "tip": "-ED es cómo se siente la persona (I am bored). -ING es lo que provoca esa sensación (The class is boring)."
+    },
+    {
+      "id": "maybe-may-be",
+      "name": "Maybe vs May be",
+      "group": "grammar",
+      "tip": "Maybe (una palabra) = quizás, suele ir al inicio: Maybe he is busy. May be (dos palabras) = puede ser o estar, va después del sujeto: He may be busy."
+    },
+    {
+      "id": "phrasal-verbs",
+      "name": "Phrasal verbs",
+      "group": "grammar",
+      "tip": "Verbo + partícula que cambia el significado: look = mirar, pero look for = buscar. Apréndelos como un bloque completo."
+    },
+    {
+      "id": "linking-words",
+      "name": "Palabras de enlace",
+      "group": "grammar",
+      "tip": "Unen ideas: and (suma), but y however (contraste), because (causa), so (resultado), first, then y finally (orden)."
+    },
+    {
+      "id": "time-expressions",
+      "name": "Expresiones de tiempo",
+      "group": "grammar",
+      "tip": "right now, at this moment, currently y these days acompañan al Present Continuous. Ojo: actually = en realidad; actualmente = currently."
+    },
+    {
+      "id": "weather-seasons",
+      "name": "Clima y estaciones",
+      "group": "vocabulary"
+    },
+    {
+      "id": "transportation-traffic",
+      "name": "Transporte y tráfico",
+      "group": "vocabulary"
+    },
+    {
+      "id": "personality",
+      "name": "Personalidad",
+      "group": "vocabulary"
+    },
+    {
+      "id": "physical-description",
+      "name": "Descripción física",
+      "group": "vocabulary"
+    },
+    {
+      "id": "money-finance",
+      "name": "Dinero y finanzas",
+      "group": "vocabulary"
+    },
+    {
+      "id": "love-money",
+      "name": "Amor y dinero",
+      "group": "vocabulary"
+    },
+    {
+      "id": "goals-motivation",
+      "name": "Metas y motivación",
+      "group": "vocabulary"
+    },
+    {
+      "id": "stress-wellbeing",
+      "name": "Estrés y bienestar",
+      "group": "vocabulary"
+    },
+    {
+      "id": "feelings-relationships",
+      "name": "Sentimientos y relaciones",
+      "group": "vocabulary"
+    },
+    {
+      "id": "privacy-security",
+      "name": "Privacidad y seguridad",
+      "group": "vocabulary"
+    },
+    {
+      "id": "first-aid-hospital",
+      "name": "Primeros auxilios y hospital",
+      "group": "vocabulary"
+    },
+    {
+      "id": "wishes-dreams",
+      "name": "Deseos y sueños",
+      "group": "vocabulary"
+    },
+    {
+      "id": "travel-vacations",
+      "name": "Viajes y vacaciones",
+      "group": "vocabulary"
+    },
+    {
+      "id": "christmas-decoration",
+      "name": "Navidad y decoración",
+      "group": "vocabulary"
+    },
+    {
+      "id": "memes-social-media",
+      "name": "Memes y redes sociales",
+      "group": "vocabulary"
+    },
+    {
+      "id": "common-expressions",
+      "name": "Expresiones comunes",
+      "group": "vocabulary"
+    },
+    {
+      "id": "general-vocabulary",
+      "name": "Vocabulario general",
+      "group": "vocabulary"
+    }
+  ],
+  "_categoryTopics": "Valores de la columna Category / Class-Topic del Excel -> tema",
+  "categoryTopics": {
+    "phrasal verbs": "phrasal-verbs",
+    "weather & seasons": "weather-seasons",
+    "transportation & traffic": "transportation-traffic",
+    "personality": "personality",
+    "physical description": "physical-description",
+    "money & finance": "money-finance",
+    "goals & motivation": "goals-motivation",
+    "general vocabulary": "general-vocabulary",
+    "travel & vacations": "travel-vacations",
+    "christmas & decoration": "christmas-decoration",
+    "privacy & security": "privacy-security",
+    "wishes & dreams": "wishes-dreams",
+    "present continuous": "present-continuous",
+    "present perfect continuous": "present-perfect-continuous",
+    "future continuous": "future-continuous"
+  },
+  "_wordTypeTopics": "Valores de la columna Word Type que agregan además un tema gramatical",
+  "wordTypeTopics": {
+    "adverb": "adverbs",
+    "time expression": "time-expressions",
+    "phrasal verb": "phrasal-verbs"
+  },
+  "_sheetTopics": "Hojas de Homeworks.xlsx -> tema. Al agregar una clase nueva, añade aquí su hoja.",
+  "sheetTopics": {
+    "Transition Words": "linking-words",
+    "19-11-26-MoneyAndFinance": "money-finance",
+    "20-11-26": "feelings-relationships",
+    "23-11-26": "privacy-security",
+    "24-11-26": "wishes-dreams",
+    "26-11-2026": "love-money",
+    "27-11-2026": "travel-vacations",
+    "03-12-2026": "memes-social-media"
+  },
+  "_notebookSections": "Encabezados ## del cuaderno -> tema, para tablas Inglés/Español y viñetas 'EN --- ES'",
+  "notebookSections": {
+    "Time Expressions": "time-expressions",
+    "Common Expressions": "common-expressions",
+    "Talking About Goals": "goals-motivation",
+    "My Goals": "goals-motivation"
+  },
+  "_ignoreSheets": "Hojas de Homeworks.xlsx que se saltan (vacías o de borrador).",
+  "ignoreSheets": [
+    "Hoja1"
+  ]
+}

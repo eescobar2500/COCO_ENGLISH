@@ -1,0 +1,21 @@
+{
+  "name": "cocoenglish",
+  "version": "0.1.0",
+  "description": "Juego para aprender el inglés de English Basic Three: palabras que caen y hay que completar.",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "import": "node scripts/import-content.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@phosphor-icons/web": "^2.1.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0"
+  }
+}

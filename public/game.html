@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>Jugar · CocoEnglish</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="/vendor/phosphor/duotone/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+  <div id="game" class="game">
+    <header class="hud">
+      <div class="hud-left">
+        <a class="hud-btn" href="/dashboard" title="Salir al panel" aria-label="Salir al panel"><i class="ph-fill ph-x"></i></a>
+        <button id="pauseBtn" class="hud-btn" type="button" title="Pausa (Esc)" aria-label="Pausa"><i class="ph-fill ph-pause"></i></button>
+        <span id="modeChip" class="chip"></span>
+      </div>
+      <div class="hud-center">
+        <div id="scoreBox" class="score"><span id="score">0</span><small>puntos</small></div>
+        <div id="multi" class="multi" hidden>x2</div>
+        <div id="progress" class="progress-chip" aria-live="off"></div>
+      </div>
+      <div class="hud-right">
+        <button id="sfxBtn" class="hud-btn" type="button"></button>
+        <button id="voiceBtn" class="hud-btn" type="button"></button>
+        <div id="lives" class="lives" aria-label="Vidas"></div>
+      </div>
+    </header>
+
+    <div id="stage" class="stage">
+      <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+      <div id="ground" class="ground" aria-hidden="true"></div>
+    </div>
+
+    <form id="answerForm" class="answer-bar" autocomplete="off">
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div class="answer-row">
+        <label for="answer" class="sr-only">Tu respuesta</label>
+        <span id="langTag" class="lang-tag"></span>
+        <input id="answer" class="answer" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" placeholder="Escribe y presiona Enter" disabled>
+        <button class="btn send" type="submit" aria-label="Enviar"><i class="ph-fill ph-paper-plane-right"></i></button>
+      </div>
+    </form>
+
+    <div id="overlay" class="overlay" hidden>
+      <div id="overlayCard" class="overlay-card card"></div>
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/shared/text.js"></script>
+  <script src="/shared/settings.js"></script>
+  <script src="/shared/validator.js"></script>
+  <script src="/shared/challenges.js"></script>
+  <script src="/shared/instructions.js"></script>
+  <script src="/js/fx.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/game.js"></script>
+</body>
+</html>

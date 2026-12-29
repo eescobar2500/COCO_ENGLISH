@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CocoEnglish</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="/vendor/phosphor/duotone/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <style>
+    main {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px 16px;
+    }
+    .login {
+      width: min(440px, 100%);
+      padding: 36px 28px 30px;
+      margin-top: 60px;
+      text-align: center;
+    }
+    .coco { display: inline-block; margin-top: -78px; animation: bob 2.4s ease-in-out infinite; filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.35)); }
+    .coco img { display: block; width: 150px; height: 150px; }
+    @keyframes bob { 50% { transform: translateY(-8px) rotate(-4deg); } }
+    @media (prefers-reduced-motion: reduce) { .coco { animation: none; } }
+    .tagline { color: var(--muted); margin: 6px 0 28px; }
+    label { display: block; text-align: left; font-weight: 800; margin-bottom: 8px; }
+    input {
+      width: 100%;
+      font: inherit;
+      font-size: 1.2rem;
+      padding: 14px 18px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: rgba(0, 0, 0, 0.25);
+      color: var(--text);
+      margin-bottom: 18px;
+    }
+    input:focus { outline: none; border-color: var(--mango); }
+    form .btn { width: 100%; }
+    .error { margin-top: 14px; text-align: left; }
+    .known { margin-top: 26px; border-top: 1px solid var(--border); padding-top: 18px; }
+    .known p { color: var(--muted); margin: 0 0 10px; font-size: 0.9rem; }
+    .known .list { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="login card" aria-labelledby="title">
+      <div class="coco"><img src="/logo.svg" alt="Logo de CocoEnglish: un coco con gafas y un símbolo de idiomas" width="150" height="150"></div>
+      <h1 id="title" class="logo">CocoEnglish</h1>
+      <p class="tagline">Atrapa las palabras antes de que toquen el suelo.</p>
+
+      <form id="form" autocomplete="off">
+        <label for="name">¿Cómo te llamas?</label>
+        <input id="name" name="name" maxlength="60" placeholder="Ej. Erick Escobar" required autofocus>
+        <button class="btn" type="submit">¡Entrar! <i class="ph-fill ph-rocket-launch"></i></button>
+        <div id="error" class="error" role="alert" hidden></div>
+      </form>
+
+      <div id="known" class="known" hidden>
+        <p>O continúa como:</p>
+        <div class="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script>
+    Coco.bubbles();
+    const form = document.getElementById('form');
+    const errorBox = document.getElementById('error');
+
+    async function enter(name) {
+      errorBox.hidden = true;
+      try {
+        const player = await Coco.api('/login', { method: 'POST', body: { name } });
+        Coco.session.set({ id: player.id, displayName: player.displayName });
+        location.href = '/dashboard';
+      } catch (err) {
+        errorBox.textContent = err.message;
+        errorBox.hidden = false;
+      }
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      enter(form.name.value);
+    });
+
+    Coco.api('/profiles').then((profiles) => {
+      if (!profiles.length) return;
+      const box = document.getElementById('known');
+      const list = box.querySelector('.list');
+      for (const p of profiles.slice(0, 5)) {
+        list.append(Coco.el('button', { class: 'btn btn-ghost', type: 'button', onclick: () => enter(p.displayName) }, [Coco.icon('user-circle', 'duotone'), p.displayName]));
+      }
+      box.hidden = false;
+    }).catch(() => { /* sin perfiles previos */ });
+  </script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+{
+  "_textFixes": "Reemplazos aplicados al texto de las celdas antes de importar (corrige typos sin tocar tus Excel). [buscar, reemplazar]",
+  "textFixes": [
+    [
+      "GanarDinero",
+      "Ganar dinero"
+    ],
+    [
+      "Inrregular",
+      "Irregular"
+    ],
+    [
+      "Perdir prestado",
+      "Pedir prestado"
+    ],
+    [
+      "Billeterea",
+      "Billetera"
+    ],
+    [
+      "villetera",
+      "billetera"
+    ],
+    [
+      "bacpack",
+      "backpack"
+    ],
+    [
+      "I recive my salary",
+      "I receive my salary"
+    ],
+    [
+      "monthy",
+      "monthly"
+    ],
+    [
+      "Prosupuesto",
+      "Presupuesto"
+    ],
+    [
+      "prosupuesto",
+      "presupuesto"
+    ],
+    [
+      "Enocntre",
+      "Encontré"
+    ],
+    [
+      "I pay the electricity bill yesterday",
+      "I paid the electricity bill yesterday"
+    ],
+    [
+      "Pague la factura de electrcidad ayer",
+      "Pagué la factura de electricidad ayer"
+    ],
+    [
+      "Quiero salir mi deuda",
+      "Quiero saldar mi deuda"
+    ],
+    [
+      "Realice un pago ayer",
+      "Realicé un pago ayer"
+    ],
+    [
+      "Mi billetera esta en mi mochila",
+      "Mi billetera está en mi mochila"
+    ],
+    [
+      "compañer@",
+      "compañera"
+    ],
+    [
+      "trabjar",
+      "trabajar"
+    ]
+  ],
+  "_extraAnswers": "Traducciones alternativas por palabra en inglés (vienen de las infografías de vocabulario).",
+  "extraAnswers": {
+    "Traffic jam": {
+      "es": [
+        "Embotellamiento"
+      ]
+    },
+    "Crowded": {
+      "es": [
+        "Congestionado",
+        "Muy concurrido"
+      ]
+    },
+    "Footbridge": {
+      "es": [
+        "Pasarela peatonal"
+      ]
+    },
+    "Road work": {
+      "es": [
+        "Obras en la vía"
+      ]
+    },
+    "Road maintenance": {
+      "es": [
+        "Mantenimiento de la vía"
+      ]
+    },
+    "Bumper to bumper": {
+      "es": [
+        "Parachoques con parachoques"
+      ]
+    },
+    "Sidewalk": {
+      "es": [
+        "Vereda"
+      ]
+    },
+    "Go camping": {
+      "es": [
+        "Acampar"
+      ]
+    },
+    "Travel agent": {
+      "es": [
+        "Agencia de viajes"
+      ]
+    },
+    "To book": {
+      "es": [
+        "Hacer una reserva"
+      ]
+    },
+    "Fraudster": {
+      "es": [
+        "Estafador"
+      ]
+    }
+  },
+  "_clozes": "Hueco manual para oraciones donde el importador no encontró la palabra clave. Clave = oración en inglés tal cual.",
+  "clozes": {
+    "I trust my partner.": {
+      "en": "trust",
+      "es": "Confío"
+    }
+  }
+}

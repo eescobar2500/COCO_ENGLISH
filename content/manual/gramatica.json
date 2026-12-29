@@ -1,0 +1,47 @@
+{
+  "_info": "Ejemplos de English_Learning_Notebook.md que están en tablas de varias líneas (difíciles de leer automáticamente). 'translatedBy: claude' = el cuaderno no traía traducción.",
+  "items": [
+    { "_source": "Notebook 1.1 Present Continuous" },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "I am working.", "es": "Estoy trabajando.", "cloze": { "en": "am working", "es": "Estoy trabajando" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "They are studying.", "es": "Ellos están estudiando.", "cloze": { "en": "are", "es": "están" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "He isn't working.", "es": "Él no está trabajando.", "cloze": { "en": ["isn't", "is not"], "es": "no está" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "Are you studying English?", "es": "¿Estás estudiando inglés?", "cloze": { "en": "studying", "es": "estudiando" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "He is working.", "es": "Él está trabajando.", "cloze": { "en": "is", "es": "está" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "He is not working.", "es": "Él no está trabajando.", "cloze": { "en": "working", "es": "trabajando" } },
+    { "type": "sentence", "topics": ["present-continuous"], "en": "Is he working?", "es": "¿Está él trabajando?", "cloze": { "en": "Is", "es": "Está" }, "translatedBy": "claude" },
+
+    { "_source": "Notebook 1.2 Present Perfect Continuous" },
+    { "type": "sentence", "topics": ["present-perfect-continuous"], "en": "I have been running.", "es": "He estado corriendo.", "cloze": { "en": "have been", "es": "He estado" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["present-perfect-continuous"], "en": "I have not been running.", "es": "No he estado corriendo.", "cloze": { "en": ["have not been", "haven't been"], "es": "No he estado" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["present-perfect-continuous"], "en": "Have you been running?", "es": "¿Has estado corriendo?", "cloze": { "en": "been", "es": "estado" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["present-perfect-continuous"], "en": "I have been working.", "es": "He estado trabajando.", "cloze": { "en": "working", "es": "trabajando" }, "translatedBy": "claude" },
+
+    { "_source": "Notebook 1.3 Future Continuous" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "I will be working.", "es": "Estaré trabajando.", "cloze": { "en": "will be", "es": "Estaré" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "I will not be working.", "es": "No estaré trabajando.", "cloze": { "en": ["will not be", "won't be"], "es": "No estaré" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "Will you be working?", "es": "¿Estarás trabajando?", "cloze": { "en": "Will", "es": "Estarás" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "I will be working tomorrow.", "es": "Estaré trabajando mañana.", "cloze": { "en": "will be working", "es": "Estaré trabajando" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "She will be studying at 8 PM.", "es": "Ella estará estudiando a las 8 PM.", "cloze": { "en": "will be", "es": "estará" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["future-continuous"], "en": "They will be traveling next week.", "es": "Ellos estarán viajando la próxima semana.", "cloze": { "en": "traveling", "es": "viajando" }, "translatedBy": "claude" },
+
+    { "_source": "Notebook 3.1 George's Garden" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Great", "es": "Genial / fantástico / grande", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Garden", "es": "Jardín", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Grow", "es": "Cultivar / crecer", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Giant", "es": "Gigante", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Flowers", "es": "Flores", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Plants", "es": "Plantas", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Every morning", "es": "Todas las mañanas / cada mañana", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Take care of", "es": "Cuidar / cuidar de", "translatedBy": "claude" },
+    { "type": "word", "topics": ["general-vocabulary"], "en": "Beautiful", "es": "Hermoso / bonito", "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["general-vocabulary"], "en": "George has a great garden.", "es": "George tiene un jardín fantástico.", "cloze": { "en": "garden", "es": "jardín" } },
+    { "type": "sentence", "topics": ["general-vocabulary"], "en": "He grows giant flowers and green plants.", "es": "Cultiva flores gigantes y plantas verdes.", "cloze": { "en": "grows", "es": "Cultiva" } },
+    { "type": "sentence", "topics": ["general-vocabulary"], "en": "Every morning, he enjoys taking care of his garden.", "es": "Todas las mañanas disfruta cuidando su jardín.", "cloze": { "en": "taking care of", "es": "cuidando" } },
+
+    { "_source": "Notebook 4 Goals and Motivation" },
+    { "type": "sentence", "topics": ["goals-motivation"], "en": "Today I will do what others won't, so tomorrow I can accomplish what others can't.", "es": "Hoy haré lo que otros no harán, para que mañana pueda lograr lo que otros no pueden.", "cloze": { "en": "accomplish", "es": "lograr" } },
+    { "type": "sentence", "topics": ["goals-motivation"], "en": "In the long term, I want to finish college.", "es": "A largo plazo, quiero terminar la universidad.", "cloze": { "en": "long term", "es": "largo plazo" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["goals-motivation"], "en": "I want to buy a car in the future.", "es": "Quiero comprar un auto en el futuro.", "cloze": { "en": "future", "es": "futuro" }, "translatedBy": "claude" },
+    { "type": "sentence", "topics": ["goals-motivation"], "en": "I want to become independent.", "es": "Quiero volverme independiente.", "cloze": { "en": "become independent", "es": "volverme independiente" }, "translatedBy": "claude" }
+  ]
+}

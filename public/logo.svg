@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 10 194 194" role="img" aria-label="CocoEnglish: coco con gafas y símbolo de idiomas">
+  <defs>
+    <radialGradient id="cocoBody" cx="38%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#b9824f"/>
+      <stop offset="0.55" stop-color="#8a5530"/>
+      <stop offset="1" stop-color="#5c3319"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9be86f"/>
+      <stop offset="1" stop-color="#3fae4a"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ec4b6"/>
+      <stop offset="1" stop-color="#8e7cff"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f6ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#9fd3ff" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sombra -->
+  <ellipse cx="96" cy="186" rx="54" ry="8" fill="#000" opacity="0.22"/>
+
+  <!-- brote de palmera -->
+  <path d="M96 48 C 84 26, 62 22, 48 30 C 66 32, 80 40, 92 52 Z" fill="url(#leaf)"/>
+  <path d="M98 48 C 104 22, 126 14, 142 20 C 124 26, 110 36, 102 52 Z" fill="url(#leaf)"/>
+  <path d="M96 50 C 96 36, 100 28, 104 24" stroke="#3a8f3d" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- cuerpo del coco -->
+  <circle cx="96" cy="114" r="68" fill="url(#cocoBody)"/>
+  <!-- fibras -->
+  <g stroke="#4a2812" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.45">
+    <path d="M52 76 q6 -4 12 -2"/>
+    <path d="M44 100 q5 -5 11 -4"/>
+    <path d="M138 82 q6 2 9 7"/>
+    <path d="M146 116 q4 5 3 11"/>
+    <path d="M60 156 q6 3 12 2"/>
+    <path d="M118 160 q6 -1 11 -5"/>
+    <path d="M40 128 q2 6 7 10"/>
+    <path d="M80 58 q5 -3 11 -2"/>
+  </g>
+  <!-- brillo -->
+  <ellipse cx="70" cy="76" rx="16" ry="9" fill="#fff" opacity="0.16" transform="rotate(-30 70 76)"/>
+
+  <!-- mejillas -->
+  <ellipse cx="58" cy="136" rx="10" ry="6" fill="#ff7a8a" opacity="0.55"/>
+  <ellipse cx="130" cy="136" rx="10" ry="6" fill="#ff7a8a" opacity="0.55"/>
+
+  <!-- ojos -->
+  <ellipse cx="72" cy="115" rx="7.5" ry="9" fill="#1b1140"/>
+  <ellipse cx="116" cy="115" rx="7.5" ry="9" fill="#1b1140"/>
+  <circle cx="75" cy="111" r="2.8" fill="#fff"/>
+  <circle cx="119" cy="111" r="2.8" fill="#fff"/>
+
+  <!-- gafas -->
+  <g stroke="#1b1140" stroke-width="6" fill="url(#lens)" stroke-linejoin="round">
+    <circle cx="72" cy="113" r="20"/>
+    <circle cx="116" cy="113" r="20"/>
+  </g>
+  <path d="M92 110 q2 -6 4 -6 q2 0 4 6" stroke="#1b1140" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M52 108 L32 100" stroke="#1b1140" stroke-width="5" stroke-linecap="round"/>
+  <path d="M136 108 L158 101" stroke="#1b1140" stroke-width="5" stroke-linecap="round"/>
+  <!-- reflejos de las gafas -->
+  <path d="M60 104 q4 -7 12 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85"/>
+  <path d="M104 104 q4 -7 12 -8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- sonrisa -->
+  <path d="M82 146 q14 14 28 0" stroke="#1b1140" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M90 151 q6 5 12 0 q-6 6 -12 0 Z" fill="#ff6b6b"/>
+
+  <!-- burbuja de idiomas en el costado de la cabeza -->
+  <g transform="translate(142 28)">
+    <path d="M6 0 H52 a12 12 0 0 1 12 12 V38 a12 12 0 0 1 -12 12 H22 L8 62 L10 50 H6 a12 12 0 0 1 -12 -12 V12 A12 12 0 0 1 6 0 Z"
+          fill="url(#bubble)" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+    <!-- "A" -->
+    <path d="M4 38 L13 12 L22 38 M7.5 29 H18.5" stroke="#fff" stroke-width="4.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- "文" -->
+    <g stroke="#ffd36b" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 9 V14"/>
+      <path d="M30 17 H54"/>
+      <path d="M48 19 Q44 32 30 40"/>
+      <path d="M35 21 Q40 32 55 40"/>
+    </g>
+  </g>
+</svg>

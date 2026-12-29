@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi progreso · CocoEnglish</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="/vendor/phosphor/duotone/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/dashboard.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img class="brand-logo" src="/logo.svg" alt="" width="44" height="44"> <span class="logo small">CocoEnglish</span></div>
+    <button id="logout" class="btn btn-ghost" type="button"><i class="ph-duotone ph-users-three"></i> Cambiar de jugador</button>
+  </header>
+
+  <main class="wrap">
+    <section class="hello">
+      <h1 id="greeting">¡Hola!</h1>
+      <p class="muted">Elige uno o varios temas, la dirección y la dificultad. ¡Luego a jugar!</p>
+      <div id="overview" class="overview" aria-label="Resumen de tu progreso"></div>
+      <div id="records" class="records" hidden></div>
+    </section>
+
+    <div id="error" class="error" role="alert" hidden></div>
+
+    <section class="group" aria-labelledby="g-tenses">
+      <div class="group-head">
+        <h2 id="g-tenses"><i class="ph-duotone ph-clock-countdown icon-tenses" aria-hidden="true"></i> Tiempos verbales</h2>
+        <button class="btn btn-ghost select-all" type="button" data-group="tenses">Seleccionar todo</button>
+      </div>
+      <div class="topics" data-group="tenses"></div>
+    </section>
+
+    <section class="group" aria-labelledby="g-grammar">
+      <div class="group-head">
+        <h2 id="g-grammar"><i class="ph-duotone ph-book-open-text icon-grammar" aria-hidden="true"></i> Gramática</h2>
+        <button class="btn btn-ghost select-all" type="button" data-group="grammar">Seleccionar todo</button>
+      </div>
+      <div class="topics" data-group="grammar"></div>
+    </section>
+
+    <section class="group" aria-labelledby="g-vocab">
+      <div class="group-head">
+        <h2 id="g-vocab"><i class="ph-duotone ph-cards icon-vocab" aria-hidden="true"></i> Vocabulario</h2>
+        <button class="btn btn-ghost select-all" type="button" data-group="vocabulary">Seleccionar todo</button>
+      </div>
+      <div class="topics" data-group="vocabulary"></div>
+    </section>
+  </main>
+
+  <footer class="playbar card">
+    <div class="setting">
+      <span class="setting-label" id="lbl-dir">Dirección</span>
+      <div class="segmented" id="direction" role="radiogroup" aria-labelledby="lbl-dir"></div>
+    </div>
+    <div class="setting">
+      <span class="setting-label" id="lbl-diff">Dificultad</span>
+      <div class="segmented" id="difficulty" role="radiogroup" aria-labelledby="lbl-diff"></div>
+      <small id="diff-desc" class="muted"></small>
+    </div>
+    <button id="play" class="btn play" type="button" disabled>¡Jugar!</button>
+  </footer>
+
+  <script src="/js/common.js"></script>
+  <script src="/shared/settings.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

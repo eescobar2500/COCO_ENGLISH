@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudiar · CocoEnglish</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/vendor/phosphor/fill/style.css">
+  <link rel="stylesheet" href="/vendor/phosphor/duotone/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/study.css">
+</head>
+<body>
+  <header class="study-top">
+    <a class="back" href="/dashboard"><i class="ph-fill ph-arrow-left"></i> Panel</a>
+    <div class="study-title">
+      <img src="/logo.svg" alt="" width="36" height="36">
+      <span id="topicName">Estudiar</span>
+    </div>
+    <div id="steps" class="steps" hidden></div>
+  </header>
+
+  <main class="study-main">
+    <div id="app" class="study-app" aria-live="polite"></div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/shared/text.js"></script>
+  <script src="/shared/settings.js"></script>
+  <script src="/shared/validator.js"></script>
+  <script src="/shared/challenges.js"></script>
+  <script src="/shared/study.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,1802 @@
+{
+  "_info": "Generado por scripts/build-phrasal-verbs.js — 69 phrasal verbs. Edita el script, no este archivo.",
+  "items": [
+    {
+      "_source": "Phrasal verbs frecuentes (listas de frecuencia Liu 2011 / PHaVE; nivel A1–A2)"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get up",
+      "es": "Levantarse (de la cama)",
+      "example": {
+        "en": "I get up at six every day.",
+        "es": "Me levanto a las seis todos los días."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I get up at six every day.",
+      "es": "Me levanto a las seis todos los días.",
+      "cloze": {
+        "en": "get up",
+        "es": "Me levanto"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Wake up",
+      "es": "Despertarse",
+      "example": {
+        "en": "I wake up early on Mondays.",
+        "es": "Me despierto temprano los lunes."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I wake up early on Mondays.",
+      "es": "Me despierto temprano los lunes.",
+      "cloze": {
+        "en": "wake up",
+        "es": "Me despierto"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Lie down",
+      "es": "Acostarse",
+      "example": {
+        "en": "I lie down when I feel under the weather.",
+        "es": "Me acuesto cuando me siento mal."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I lie down when I feel under the weather.",
+      "es": "Me acuesto cuando me siento mal.",
+      "cloze": {
+        "en": "lie down",
+        "es": "Me acuesto"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Put on",
+      "es": "Ponerse (ropa)",
+      "example": {
+        "en": "I put on my jacket because it is cold.",
+        "es": "Me pongo la chaqueta porque hace frío."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I put on my jacket because it is cold.",
+      "es": "Me pongo la chaqueta porque hace frío.",
+      "cloze": {
+        "en": "put on",
+        "es": "Me pongo"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Take off",
+      "es": "Quitarse (ropa) / despegar",
+      "example": {
+        "en": "The plane takes off at noon.",
+        "es": "El avión despega al mediodía."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "The plane takes off at noon.",
+      "es": "El avión despega al mediodía.",
+      "cloze": {
+        "en": "takes off",
+        "es": "despega"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Try on",
+      "es": "Probarse (ropa)",
+      "example": {
+        "en": "Can I try on this shirt?",
+        "es": "¿Puedo probarme esta camisa?"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Can I try on this shirt?",
+      "es": "¿Puedo probarme esta camisa?",
+      "cloze": {
+        "en": "try on",
+        "es": "probarme"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Dress up",
+      "es": "Arreglarse / disfrazarse",
+      "example": {
+        "en": "We dress up for the party.",
+        "es": "Nos arreglamos para la fiesta."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We dress up for the party.",
+      "es": "Nos arreglamos para la fiesta.",
+      "cloze": {
+        "en": "dress up",
+        "es": "Nos arreglamos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Clean up",
+      "es": "Limpiar / ordenar",
+      "example": {
+        "en": "Clean up your room, please.",
+        "es": "Limpia tu cuarto, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Clean up your room, please.",
+      "es": "Limpia tu cuarto, por favor.",
+      "cloze": {
+        "en": "Clean up",
+        "es": "Limpia"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Throw away",
+      "es": "Tirar (a la basura)",
+      "example": {
+        "en": "I throw away the old papers.",
+        "es": "Tiro los papeles viejos."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I throw away the old papers.",
+      "es": "Tiro los papeles viejos.",
+      "cloze": {
+        "en": "throw away",
+        "es": "Tiro"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Eat out",
+      "es": "Comer fuera",
+      "example": {
+        "en": "We eat out on Sundays.",
+        "es": "Comemos fuera los domingos."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We eat out on Sundays.",
+      "es": "Comemos fuera los domingos.",
+      "cloze": {
+        "en": "eat out",
+        "es": "Comemos fuera"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Work out",
+      "es": "Hacer ejercicio",
+      "example": {
+        "en": "I work out at the gym three times a week.",
+        "es": "Hago ejercicio en el gimnasio tres veces por semana."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I work out at the gym three times a week.",
+      "es": "Hago ejercicio en el gimnasio tres veces por semana.",
+      "cloze": {
+        "en": "work out",
+        "es": "Hago ejercicio"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Hurry up",
+      "es": "Apurarse / darse prisa",
+      "example": {
+        "en": "Hurry up, we are late!",
+        "es": "¡Apúrate, vamos tarde!"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Hurry up, we are late!",
+      "es": "¡Apúrate, vamos tarde!",
+      "cloze": {
+        "en": "Hurry up",
+        "es": "Apúrate"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Come back",
+      "es": "Volver (venir de regreso)",
+      "example": {
+        "en": "I come back home at seven.",
+        "es": "Vuelvo a casa a las siete."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I come back home at seven.",
+      "es": "Vuelvo a casa a las siete.",
+      "cloze": {
+        "en": "come back",
+        "es": "Vuelvo"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go back",
+      "es": "Regresar (ir de regreso)",
+      "example": {
+        "en": "I want to go back to Japan.",
+        "es": "Quiero regresar a Japón."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I want to go back to Japan.",
+      "es": "Quiero regresar a Japón.",
+      "cloze": {
+        "en": "go back",
+        "es": "regresar"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get back",
+      "es": "Estar de vuelta (de un viaje)",
+      "example": {
+        "en": "When do you get back from your trip?",
+        "es": "¿Cuándo estás de vuelta de tu viaje?"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "When do you get back from your trip?",
+      "es": "¿Cuándo estás de vuelta de tu viaje?",
+      "cloze": {
+        "en": "get back",
+        "es": "estás de vuelta"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go out",
+      "es": "Salir (a divertirse)",
+      "example": {
+        "en": "We go out on Friday nights.",
+        "es": "Salimos los viernes por la noche."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We go out on Friday nights.",
+      "es": "Salimos los viernes por la noche.",
+      "cloze": {
+        "en": "go out",
+        "es": "Salimos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Sit down",
+      "es": "Sentarse",
+      "example": {
+        "en": "Please sit down.",
+        "es": "Por favor, siéntate."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Please sit down.",
+      "es": "Por favor, siéntate.",
+      "cloze": {
+        "en": "sit down",
+        "es": "siéntate"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Stand up",
+      "es": "Ponerse de pie",
+      "example": {
+        "en": "Stand up, please.",
+        "es": "Ponte de pie, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Stand up, please.",
+      "es": "Ponte de pie, por favor.",
+      "cloze": {
+        "en": "Stand up",
+        "es": "Ponte de pie"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn around",
+      "es": "Darse la vuelta",
+      "example": {
+        "en": "Turn around and look at me.",
+        "es": "Date la vuelta y mírame."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn around and look at me.",
+      "es": "Date la vuelta y mírame.",
+      "cloze": {
+        "en": "Turn around",
+        "es": "Date la vuelta"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get on",
+      "es": "Subirse (al bus o tren)",
+      "example": {
+        "en": "I get on the bus at eight.",
+        "es": "Me subo al autobús a las ocho."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I get on the bus at eight.",
+      "es": "Me subo al autobús a las ocho.",
+      "cloze": {
+        "en": "get on",
+        "es": "Me subo"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get off",
+      "es": "Bajarse (del bus o tren)",
+      "example": {
+        "en": "I get off the bus near my office.",
+        "es": "Me bajo del autobús cerca de mi oficina."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I get off the bus near my office.",
+      "es": "Me bajo del autobús cerca de mi oficina.",
+      "cloze": {
+        "en": "get off",
+        "es": "Me bajo"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get in",
+      "es": "Subirse (al carro)",
+      "example": {
+        "en": "Get in the car, please.",
+        "es": "Súbete al carro, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get in the car, please.",
+      "es": "Súbete al carro, por favor.",
+      "cloze": {
+        "en": "Get in",
+        "es": "Súbete"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get out",
+      "es": "Bajarse (del carro) / salir",
+      "example": {
+        "en": "Get out of the car slowly.",
+        "es": "Bájate del carro despacio."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get out of the car slowly.",
+      "es": "Bájate del carro despacio.",
+      "cloze": {
+        "en": "Get out",
+        "es": "Bájate"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go up",
+      "es": "Subir (aumentar)",
+      "example": {
+        "en": "Prices go up every year.",
+        "es": "Los precios suben cada año."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Prices go up every year.",
+      "es": "Los precios suben cada año.",
+      "cloze": {
+        "en": "go up",
+        "es": "suben"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go down",
+      "es": "Bajar (disminuir)",
+      "example": {
+        "en": "The temperature goes down at night.",
+        "es": "La temperatura baja en la noche."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "The temperature goes down at night.",
+      "es": "La temperatura baja en la noche.",
+      "cloze": {
+        "en": "goes down",
+        "es": "baja"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Slow down",
+      "es": "Ir más despacio",
+      "example": {
+        "en": "Slow down, you are driving too fast.",
+        "es": "Ve más despacio, estás manejando muy rápido."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Slow down, you are driving too fast.",
+      "es": "Ve más despacio, estás manejando muy rápido.",
+      "cloze": {
+        "en": "Slow down",
+        "es": "Ve más despacio"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Drop off",
+      "es": "Dejar (a alguien en un lugar)",
+      "example": {
+        "en": "I drop off my son at school.",
+        "es": "Dejo a mi hijo en la escuela."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I drop off my son at school.",
+      "es": "Dejo a mi hijo en la escuela.",
+      "cloze": {
+        "en": "drop off",
+        "es": "Dejo"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Check in",
+      "es": "Registrarse (hotel o aeropuerto)",
+      "example": {
+        "en": "We check in at the hotel at three.",
+        "es": "Nos registramos en el hotel a las tres."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We check in at the hotel at three.",
+      "es": "Nos registramos en el hotel a las tres.",
+      "cloze": {
+        "en": "check in",
+        "es": "Nos registramos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Check out",
+      "es": "Dejar el hotel",
+      "example": {
+        "en": "We check out of the hotel at noon.",
+        "es": "Dejamos el hotel al mediodía."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We check out of the hotel at noon.",
+      "es": "Dejamos el hotel al mediodía.",
+      "cloze": {
+        "en": "check out",
+        "es": "Dejamos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn on",
+      "es": "Encender",
+      "example": {
+        "en": "Turn on the TV, please.",
+        "es": "Enciende la televisión, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn on the TV, please.",
+      "es": "Enciende la televisión, por favor.",
+      "cloze": {
+        "en": "Turn on",
+        "es": "Enciende"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn off",
+      "es": "Apagar",
+      "example": {
+        "en": "Turn off the lights, please.",
+        "es": "Apaga las luces, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn off the lights, please.",
+      "es": "Apaga las luces, por favor.",
+      "cloze": {
+        "en": "Turn off",
+        "es": "Apaga"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn up",
+      "es": "Subir (el volumen)",
+      "example": {
+        "en": "Turn up the music, please.",
+        "es": "Sube la música, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn up the music, please.",
+      "es": "Sube la música, por favor.",
+      "cloze": {
+        "en": "Turn up",
+        "es": "Sube"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn down",
+      "es": "Bajar (el volumen) / rechazar",
+      "example": {
+        "en": "Turn down the TV, please.",
+        "es": "Baja la televisión, por favor."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Turn down the TV, please.",
+      "es": "Baja la televisión, por favor.",
+      "cloze": {
+        "en": "Turn down",
+        "es": "Baja"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Shut down",
+      "es": "Apagar (la computadora) / cerrar",
+      "example": {
+        "en": "Shut down the computer before you leave.",
+        "es": "Apaga la computadora antes de irte."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Shut down the computer before you leave.",
+      "es": "Apaga la computadora antes de irte.",
+      "cloze": {
+        "en": "Shut down",
+        "es": "Apaga"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Log in",
+      "es": "Iniciar sesión",
+      "example": {
+        "en": "I log in to my account every morning.",
+        "es": "Inicio sesión en mi cuenta cada mañana."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I log in to my account every morning.",
+      "es": "Inicio sesión en mi cuenta cada mañana.",
+      "cloze": {
+        "en": "log in",
+        "es": "Inicio sesión"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Sign up",
+      "es": "Inscribirse",
+      "example": {
+        "en": "I want to sign up for a gym.",
+        "es": "Quiero inscribirme en un gimnasio."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I want to sign up for a gym.",
+      "es": "Quiero inscribirme en un gimnasio.",
+      "cloze": {
+        "en": "sign up",
+        "es": "inscribirme"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Set up",
+      "es": "Instalar / organizar",
+      "example": {
+        "en": "We set up the computer in the office.",
+        "es": "Instalamos la computadora en la oficina."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We set up the computer in the office.",
+      "es": "Instalamos la computadora en la oficina.",
+      "cloze": {
+        "en": "set up",
+        "es": "Instalamos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Break down",
+      "es": "Descomponerse / averiarse",
+      "example": {
+        "en": "My car breaks down a lot.",
+        "es": "Mi carro se descompone mucho."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "My car breaks down a lot.",
+      "es": "Mi carro se descompone mucho.",
+      "cloze": {
+        "en": "breaks down",
+        "es": "se descompone"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Grow up",
+      "es": "Crecer (hacerse adulto)",
+      "example": {
+        "en": "I grew up in a small town.",
+        "es": "Crecí en un pueblo pequeño."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I grew up in a small town.",
+      "es": "Crecí en un pueblo pequeño.",
+      "cloze": {
+        "en": "grew up",
+        "es": "Crecí"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Look after",
+      "es": "Cuidar (a alguien)",
+      "example": {
+        "en": "I look after my little sister.",
+        "es": "Cuido a mi hermana pequeña."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I look after my little sister.",
+      "es": "Cuido a mi hermana pequeña.",
+      "cloze": {
+        "en": "look after",
+        "es": "Cuido"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Get along with",
+      "es": "Llevarse bien con",
+      "example": {
+        "en": "I get along with my coworkers.",
+        "es": "Me llevo bien con mis compañeros de trabajo."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I get along with my coworkers.",
+      "es": "Me llevo bien con mis compañeros de trabajo.",
+      "cloze": {
+        "en": "get along with",
+        "es": "Me llevo bien con"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Hang out",
+      "es": "Pasar el rato",
+      "example": {
+        "en": "I hang out with my friends on weekends.",
+        "es": "Paso el rato con mis amigos los fines de semana."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I hang out with my friends on weekends.",
+      "es": "Paso el rato con mis amigos los fines de semana.",
+      "cloze": {
+        "en": "hang out",
+        "es": "Paso el rato"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Calm down",
+      "es": "Calmarse",
+      "example": {
+        "en": "Calm down, everything is OK.",
+        "es": "Cálmate, todo está bien."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Calm down, everything is OK.",
+      "es": "Cálmate, todo está bien.",
+      "cloze": {
+        "en": "Calm down",
+        "es": "Cálmate"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Cheer up",
+      "es": "Animarse",
+      "example": {
+        "en": "Cheer up! Tomorrow is a new day.",
+        "es": "¡Anímate! Mañana es un nuevo día."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Cheer up! Tomorrow is a new day.",
+      "es": "¡Anímate! Mañana es un nuevo día.",
+      "cloze": {
+        "en": "Cheer up",
+        "es": "Anímate"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Show up",
+      "es": "Aparecer / llegar",
+      "example": {
+        "en": "He didn't show up to the party.",
+        "es": "Él no apareció en la fiesta."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "He didn't show up to the party.",
+      "es": "Él no apareció en la fiesta.",
+      "cloze": {
+        "en": "show up",
+        "es": "apareció"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Run into",
+      "es": "Encontrarse con (por casualidad)",
+      "example": {
+        "en": "I ran into my teacher at the mall.",
+        "es": "Me encontré con mi profesora en el centro comercial."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I ran into my teacher at the mall.",
+      "es": "Me encontré con mi profesora en el centro comercial.",
+      "cloze": {
+        "en": "ran into",
+        "es": "Me encontré con"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Make fun of",
+      "es": "Burlarse de",
+      "example": {
+        "en": "Don't make fun of your classmates.",
+        "es": "No te burles de tus compañeros."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Don't make fun of your classmates.",
+      "es": "No te burles de tus compañeros.",
+      "cloze": {
+        "en": "make fun of",
+        "es": "te burles de"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Crack up",
+      "es": "Hacer reír mucho (a alguien)",
+      "example": {
+        "en": "That meme cracks me up.",
+        "es": "Ese meme me hace reír mucho."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "That meme cracks me up.",
+      "es": "Ese meme me hace reír mucho.",
+      "cloze": {
+        "en": "cracks me up",
+        "es": "me hace reír mucho"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Bring out",
+      "es": "Sacar / resaltar",
+      "example": {
+        "en": "This color brings out your eyes.",
+        "es": "Este color resalta tus ojos."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "This color brings out your eyes.",
+      "es": "Este color resalta tus ojos.",
+      "cloze": {
+        "en": "brings out",
+        "es": "resalta"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go on",
+      "es": "Continuar / seguir",
+      "example": {
+        "en": "Please go on with your story.",
+        "es": "Por favor, continúa con tu historia."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Please go on with your story.",
+      "es": "Por favor, continúa con tu historia.",
+      "cloze": {
+        "en": "go on",
+        "es": "continúa"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go ahead",
+      "es": "Adelante (hazlo)",
+      "example": {
+        "en": "Go ahead, ask your question.",
+        "es": "Adelante, haz tu pregunta."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Go ahead, ask your question.",
+      "es": "Adelante, haz tu pregunta.",
+      "cloze": {
+        "en": "Go ahead",
+        "es": "Adelante"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Come on",
+      "es": "¡Vamos! (para animar)",
+      "example": {
+        "en": "Come on, you can do it!",
+        "es": "¡Vamos, tú puedes!"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Come on, you can do it!",
+      "es": "¡Vamos, tú puedes!",
+      "cloze": {
+        "en": "Come on",
+        "es": "Vamos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Hold on",
+      "es": "Esperar (un momento)",
+      "example": {
+        "en": "Hold on, I'm coming.",
+        "es": "Espera, ya voy."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Hold on, I'm coming.",
+      "es": "Espera, ya voy.",
+      "cloze": {
+        "en": "Hold on",
+        "es": "Espera"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Look up",
+      "es": "Buscar (información)",
+      "example": {
+        "en": "I look up new words in the dictionary.",
+        "es": "Busco palabras nuevas en el diccionario."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I look up new words in the dictionary.",
+      "es": "Busco palabras nuevas en el diccionario.",
+      "cloze": {
+        "en": "look up",
+        "es": "Busco"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Figure out",
+      "es": "Entender / descifrar",
+      "example": {
+        "en": "I can't figure out this problem.",
+        "es": "No puedo entender este problema."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I can't figure out this problem.",
+      "es": "No puedo entender este problema.",
+      "cloze": {
+        "en": "figure out",
+        "es": "entender"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Point out",
+      "es": "Señalar",
+      "example": {
+        "en": "The teacher points out my mistakes.",
+        "es": "La profesora señala mis errores."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "The teacher points out my mistakes.",
+      "es": "La profesora señala mis errores.",
+      "cloze": {
+        "en": "points out",
+        "es": "señala"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Make up",
+      "es": "Inventar (una historia)",
+      "example": {
+        "en": "He makes up stories for his kids.",
+        "es": "Él inventa historias para sus hijos."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "He makes up stories for his kids.",
+      "es": "Él inventa historias para sus hijos.",
+      "cloze": {
+        "en": "makes up",
+        "es": "inventa"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Come up with",
+      "es": "Idear / ocurrírsele (algo)",
+      "example": {
+        "en": "She comes up with great ideas.",
+        "es": "A ella se le ocurren grandes ideas."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "She comes up with great ideas.",
+      "es": "A ella se le ocurren grandes ideas.",
+      "cloze": {
+        "en": "comes up with",
+        "es": "se le ocurren"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Carry out",
+      "es": "Llevar a cabo / realizar",
+      "example": {
+        "en": "The doctors carry out the surgery.",
+        "es": "Los médicos realizan la cirugía."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "The doctors carry out the surgery.",
+      "es": "Los médicos realizan la cirugía.",
+      "cloze": {
+        "en": "carry out",
+        "es": "realizan"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "End up",
+      "es": "Terminar (acabar en)",
+      "example": {
+        "en": "We always end up at the same restaurant.",
+        "es": "Siempre terminamos en el mismo restaurante."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We always end up at the same restaurant.",
+      "es": "Siempre terminamos en el mismo restaurante.",
+      "cloze": {
+        "en": "end up",
+        "es": "terminamos"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Fill out",
+      "es": "Llenar (un formulario)",
+      "example": {
+        "en": "Please fill out this form.",
+        "es": "Por favor, llena este formulario."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Please fill out this form.",
+      "es": "Por favor, llena este formulario.",
+      "cloze": {
+        "en": "fill out",
+        "es": "llena"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Call back",
+      "es": "Devolver la llamada",
+      "example": {
+        "en": "Please call back tomorrow.",
+        "es": "Por favor, devuelve la llamada mañana."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Please call back tomorrow.",
+      "es": "Por favor, devuelve la llamada mañana.",
+      "cloze": {
+        "en": "call back",
+        "es": "devuelve la llamada"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Give back",
+      "es": "Devolver (algo)",
+      "example": {
+        "en": "Please give back my pen.",
+        "es": "Por favor, devuélveme mi pluma."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Please give back my pen.",
+      "es": "Por favor, devuélveme mi pluma.",
+      "cloze": {
+        "en": "give back",
+        "es": "devuélveme"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Catch up",
+      "es": "Ponerse al día",
+      "example": {
+        "en": "I need to catch up on my homework.",
+        "es": "Necesito ponerme al día con mi tarea."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I need to catch up on my homework.",
+      "es": "Necesito ponerme al día con mi tarea.",
+      "cloze": {
+        "en": "catch up",
+        "es": "ponerme al día"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Put off",
+      "es": "Posponer",
+      "example": {
+        "en": "Don't put off your homework.",
+        "es": "No pospongas tu tarea."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Don't put off your homework.",
+      "es": "No pospongas tu tarea.",
+      "cloze": {
+        "en": "put off",
+        "es": "pospongas"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Run out of",
+      "es": "Quedarse sin",
+      "example": {
+        "en": "We run out of milk every week.",
+        "es": "Nos quedamos sin leche cada semana."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "We run out of milk every week.",
+      "es": "Nos quedamos sin leche cada semana.",
+      "cloze": {
+        "en": "run out of",
+        "es": "Nos quedamos sin"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Cut down on",
+      "es": "Reducir (el consumo de)",
+      "example": {
+        "en": "I want to cut down on sugar.",
+        "es": "Quiero reducir el azúcar."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I want to cut down on sugar.",
+      "es": "Quiero reducir el azúcar.",
+      "cloze": {
+        "en": "cut down on",
+        "es": "reducir"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Look forward to",
+      "es": "Esperar con ganas",
+      "example": {
+        "en": "I look forward to my vacation.",
+        "es": "Espero con ganas mis vacaciones."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "I look forward to my vacation.",
+      "es": "Espero con ganas mis vacaciones.",
+      "cloze": {
+        "en": "look forward to",
+        "es": "Espero con ganas"
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "word",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "Take over",
+      "es": "Encargarse de / tomar el control",
+      "example": {
+        "en": "My brother takes over the business.",
+        "es": "Mi hermano se encarga del negocio."
+      },
+      "translatedBy": "claude"
+    },
+    {
+      "type": "sentence",
+      "topics": [
+        "phrasal-verbs"
+      ],
+      "en": "My brother takes over the business.",
+      "es": "Mi hermano se encarga del negocio.",
+      "cloze": {
+        "en": "takes over",
+        "es": "se encarga"
+      },
+      "translatedBy": "claude"
+    }
+  ]
+}
